@@ -1,4 +1,4 @@
-# Learn Playwright
+ÿþ# Learn Playwright
 
 Playwright end-to-end test suite for learning browser automation against the OrangeHRM demo application.
 
@@ -94,4 +94,4 @@ package.json        npm dependencies and project metadata
 
 ## Continuous integration
 
-The GitHub Actions workflow installs Node.js and browser dependencies, runs the test suite, and uploads the Playwright HTML report as an artifact.
+The GitHub Actions workflow installs Node.js and browser dependencies, runs the test suite, and uploads the Playwright HTML report as an artifact.
