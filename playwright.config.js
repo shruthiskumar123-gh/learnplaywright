@@ -78,5 +78,13 @@ export default defineConfig({
   //   url: 'http://localhost:3000',
   //   reuseExistingServer: !process.env.CI,
   // },
+
+  import {defineConfig} from '@playwright/test';
+  export default defineConfig({
+    use: {
+      locale: 'en-US',
+      timezoneId: 'Asia/Kolkata',
+    },
+  });
 });
 
