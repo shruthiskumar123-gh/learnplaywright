@@ -31,6 +31,8 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+    locale: 'en-US',
+    timezoneId: 'Asia/Kolkata',
   },
 
   /* Configure projects for major browsers */
@@ -79,12 +81,5 @@ export default defineConfig({
   //   reuseExistingServer: !process.env.CI,
   // },
 
-  import {defineConfig} from '@playwright/test';
-  export default defineConfig({
-    use: {
-      locale: 'en-US',
-      timezoneId: 'Asia/Kolkata',
-    },
-  });
 });
 

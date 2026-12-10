@@ -42,6 +42,7 @@ Run one test file:
 
 ```powershell
 npx playwright test tests/login/login.spec.js
+npx playwright test tests/jobCategory/jobCategory.spec.js --project=chromium
 ```
 
 Run tests interactively:
@@ -69,6 +70,7 @@ The suite is organized under `tests/` and includes examples for:
 - Job titles
 - Recruitment vacancies
 - Buzz news posts
+- OrangeHRM job category creation using JSON test data
 - Playwright documentation navigation
 
 Shared test data is stored in `testdata/vacancy.json`. The project uses the demo credentials for the OrangeHRM open-source application.
