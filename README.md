@@ -1,4 +1,4 @@
-ÿþ# Learn Playwright
+# Learn Playwright
 
 Playwright end-to-end test suite for learning browser automation against the OrangeHRM demo application.
 
@@ -69,11 +69,11 @@ The suite is organized under `tests/` and includes examples for:
 - Claim requests
 - Job titles
 - Recruitment vacancies
-- Buzz news posts
+- Buzz newsfeed posts
 - OrangeHRM job category creation using JSON test data
 - Playwright documentation navigation
 
-Shared test data is stored in `testdata/vacancy.json`. The project uses the demo credentials for the OrangeHRM open-source application.
+Shared test data is stored in `testdata/`. The project uses the demo credentials for the OrangeHRM open-source application.
 
 ## Project structure
 
@@ -96,4 +96,4 @@ package.json        npm dependencies and project metadata
 
 ## Continuous integration
 
-The GitHub Actions workflow installs Node.js and browser dependencies, runs the test suite, and uploads the Playwright HTML report as an artifact.
+The GitHub Actions workflow installs Node.js and browser dependencies, runs the test suite, and uploads the Playwright HTML report as an artifact.
